@@ -1,0 +1,65 @@
+# === Java ===
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.iml
+
+# === Maven target ===
+target/
+
+# === Gradle ===
+.build/
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# === Java / Native Packaging Output ===
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.app
+runtime/
+jpackage/
+
+# === OS Specific ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+*.lnk
+
+# Linux
+*~
+
+# === IDEs ===
+
+# IntelliJ
+.idea/
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
